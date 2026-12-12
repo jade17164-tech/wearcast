@@ -1,0 +1,12 @@
+**
+!Dockerfile
+!wearcast_fitting.py
+!wearcast-sample.html
+!wearcast_accounts.py
+!wearcast-auth.html
+!wearcast-landing.html
+!landing-assets/
+!landing-assets/*
+!cloud/
+cloud/*
+!cloud/server.py

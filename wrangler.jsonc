@@ -1,0 +1,43 @@
+{
+  "name": "wearcast",
+  "main": "cloud/worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": true,
+  "preview_urls": false,
+  "d1_databases": [
+    {
+      "binding": "ACCOUNTS",
+      "database_name": "wearcast-accounts"
+    }
+  ],
+  "containers": [
+    {
+      "class_name": "Wearcast",
+      "scheduling_policy": "durable_object",
+      "images": {
+        "base": {
+          "dockerfile": "./Dockerfile"
+        }
+      }
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "WEARCAST",
+        "class_name": "Wearcast"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "Wearcast"
+      ]
+    }
+  ]
+}

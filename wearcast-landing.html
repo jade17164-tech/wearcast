@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="내 옷으로 날씨와 일정에 맞는 코디를 추천받고 AI 피팅으로 입어보세요.">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>Wearcast · 내 옷으로 미리 입어보기</title>
+  <link rel="stylesheet" href="/landing-assets/lookbook.css">
+</head>
+<body>
+  <header class="top">
+    <div class="bar">
+      <a class="brand" href="/" aria-label="Wearcast 홈"><svg viewBox="0 0 42 36" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" d="M14 9.4c0-5.9 9.6-6.6 9.6-.1 0 3.9-4.2 4.5-4.2 7.8L3.8 26a2.7 2.7 0 0 0 1.4 5.1h30.6c2.7 0 3.7-3.6 1.3-5L21.4 17"/><path fill="currentColor" d="m32 1 1.65 4.05L38 7l-4.35 1.75L32 13l-1.8-4.25L26 7l4.2-1.95Z"/></svg>Wearcast</a>
+      <nav aria-label="소개 화면"><a href="#studio">착장 미리보기</a><a href="#looks">코디 둘러보기</a></nav>
+      <div class="accounts"><a href="/auth?type=login">로그인</a><a class="pill" href="/auth?type=signup">시작하기</a></div>
+    </div>
+  </header>
+  <main>
+    <section id="studio" class="hero wrap" aria-labelledby="hero-title">
+      <div class="intro">
+        <h1 id="hero-title">오늘 뭐 입지?<br><em>내 옷으로</em><br>미리 입어봐요.</h1>
+        <p>내 옷장 속 옷으로 날씨와 일정에 맞는 코디를 추천받고, AI 피팅으로 입은 모습을 확인하세요.</p>
+        <a class="cta" href="/auth?type=signup">내 옷장 만들기 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="demo" data-look="stripe">
+        <div class="stage">
+          <div class="people">
+            <img class="person active" data-pose="stripe" src="/landing-assets/portrait_springStripe.webp" fetchpriority="high" alt="줄무늬 티셔츠와 크림색 팬츠를 입은 모델">
+            <img class="person" data-pose="oxford" src="/landing-assets/portrait_tryShirt.webp" alt="하늘색 옥스퍼드 셔츠와 청바지를 입은 모델" aria-hidden="true">
+            <img class="person" data-pose="polo" src="/landing-assets/portrait_summerPolo.webp" alt="그린 폴로와 아이보리 팬츠를 입은 모델" aria-hidden="true">
+          </div>
+          <div class="detail"><span>옷장 속 아이템</span><img id="product" src="/landing-assets/breton.webp" alt="스트라이프 티셔츠 상품컷"></div>
+        </div>
+        <fieldset class="switch" hidden><legend>착장 미리보기</legend>
+          <button type="button" value="stripe" aria-pressed="true">스트라이프 티</button>
+          <button type="button" value="oxford" aria-pressed="false">옥스퍼드 셔츠</button>
+          <button type="button" value="polo" aria-pressed="false">그린 폴로</button>
+        </fieldset>
+      </div>
+    </section>
+    <section id="looks" class="looks wrap" aria-labelledby="looks-title">
+      <div class="section-head"><h2 id="looks-title">일정에 맞춰 입어요.</h2><p>어디에 가는지에 따라 달라지는 코디를 살펴보세요.</p></div>
+      <div class="gallery">
+        <figure><div class="look-frame campus"><img loading="lazy" src="/landing-assets/portrait_springChore.webp" alt="연두색 재킷과 밝은 바지를 입은 전신 착장"></div><figcaption><strong>수업이 있는 날</strong><span>초어 재킷과 크림 팬츠</span></figcaption></figure>
+        <figure><div class="look-frame interview"><img loading="lazy" src="/landing-assets/portrait_navyInterview.webp" alt="남색 정장과 넥타이를 착용한 전신 착장"></div><figcaption><strong>면접 보는 날</strong><span>네이비 수트와 넥타이</span></figcaption></figure>
+        <figure><div class="look-frame walk"><img loading="lazy" src="/landing-assets/portrait_winterWool.webp" alt="카멜색 롱코트와 짙은 바지를 입은 전신 착장"></div><figcaption><strong>겨울 산책 가는 날</strong><span>울 롱코트와 터틀넥</span></figcaption></figure>
+      </div>
+    </section>
+    <section class="closing wrap" aria-labelledby="closet-title">
+      <img src="/landing-assets/homeEditorial.webp" loading="lazy" alt="니트, 재킷, 데님과 운동화를 펼쳐 놓은 옷차림">
+      <div><h2 id="closet-title">내 옷 한 벌로<br>시작해 보세요.</h2><p>옷 사진을 등록하면 내 옷장에서 코디를 만들고, 마음에 드는 착장을 룩북에 담을 수 있어요.</p><a class="cta" href="/auth?type=signup">내 옷장 만들기 <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Wearcast</span><a href="#studio">맨 위로 ↑</a></footer>
+  <script src="/landing-assets/lookbook.js" defer></script>
+</body>
+</html>
